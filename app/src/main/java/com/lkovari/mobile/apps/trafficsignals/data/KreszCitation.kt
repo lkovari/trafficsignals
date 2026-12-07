@@ -107,6 +107,7 @@ object KreszCitation {
         "tilalmi_potkocsivalbehajtanitilos5t" -> "14. § (1) t)"
         "tilalmi_segedmotorossalbehajtanitilos" -> "14. § (1) u)"
         "tilalmi_kerekparralbehajtanitilos" -> "14. § (1) v)"
+        "tilalmi_motorosrollerrelbehajtanitilos" -> "14. § (1) v/1."
         "tilalmi_kezikocsivalbemennitilos" -> "14. § (1) w)"
         "tilalmi_lovaskocsivallbehajtanitilos" -> "14. § (1) x)"
         "tilalmi_veszelyesanyagotszalljarmuvelbehajtanitilos",

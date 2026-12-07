@@ -15,14 +15,15 @@
     <string name="previous_sign">Previous</string>
     <string name="next_sign">Next</string>
     <string name="about_appname">Hungarian Traffic Signals</string>
-    <string name="about_description">Browse Hungarian KRESZ traffic signs by category. Open a category to see every sign in that group, then tap a sign for a full-size image and description. Use the flags to switch Hungarian and English (from a GB traffic-sign book).</string>
+    <string name="about_description">Browse Hungarian KRESZ traffic signs by category. Open a category to see every sign in that group, then tap a sign for a full-size image and description. Use the flags to switch Hungarian and English (from a GB traffic-sign book). The catalog follows 1/1975. (II. 5.) KPM–BM. Motor-scooter rules of Government Decree 682/2026. (XII. 4.) are in force from 1 January 2027.</string>
     <string name="about_author">Author: László Kőváry</string>
-    <string name="about_artwork">All images and illustrations, signs and diagrams based on Hungarian KRESZ tables and Wikimedia Commons SVG road-sign diagrams. Police-signal, lane-use light and some road-marking drawings are original educational diagrams. Original raster artwork is kept where no matching diagram was available.</string>
+    <string name="about_artwork">All images and illustrations, signs and diagrams based on Hungarian KRESZ tables and Wikimedia Commons SVG road-sign diagrams. Police-signal, lane-use light and some road-marking drawings are original educational diagrams. Original raster artwork is kept where no matching diagram was available. The no-entry sign for motor scooters is the Magyar Közút diagram.</string>
     <string name="about_kresz_label">Official KRESZ regulation</string>
     <string name="about_kresz_url" translatable="false">https://net.jogtar.hu/jogszabaly?docid=97500001.KPM</string>
     <string name="about_watermark">(A watermark may appear at random on some images: (c) KL ☺ — that is my former personal watermark, L for László, K for Kővári)</string>
     <string name="about_source_label">Original source</string>
     <string name="kresz_paragraph">KRESZ %s</string>
+    <string name="kresz_in_force_from">In force from 1 January 2027.</string>
     <string name="about_source_url" translatable="false">https://bitbucket.org/laszlokovary/trafficsignals-e/src/master/</string>
     <string name="about_copyright_prefix">Copyright</string>
     <string name="about_copyright_holder">2011 - 2026 by László Kővári</string>
@@ -126,7 +127,7 @@
     <string name="tilalmi_autobusszalbehajtanitilos">No bus!</string>
     <string name="tilalmi_balrabekanyarodnitilos">No left turn!</string>
     <string name="tilalmi_behajtanitilos">No entry!</string>
-    <string name="tilalmi_eloznitilos">No overtaking! Except for motorcycle, cycle, moped, tram on center the route overtaking with automotive vehicles.</string>
+    <string name="tilalmi_eloznitilos">No overtaking! The ban does not cover overtaking a two-wheeled motorcycle, moped, cycle, motor scooter, animal-drawn vehicle or handcart with a motor vehicle, overtaking a moped, cycle, motor scooter, animal-drawn vehicle or handcart with a moped, or overtaking a tram, bus or trolleybus running in the middle of the road.</string>
     <string name="tilalmi_elozesitilalomvege">End of restriction of overtaking!</string>
     <string name="tilalmi_gyalogoskozlekedesetilos">No pedestrians!</string>
     <string name="tilalmi_gepjarmuvelmgvlassujbehajtanitilos">No automotive vehicles, Agricultural vehicles, slow vehicles except for motorcycles!</string>
@@ -134,6 +135,7 @@
     <string name="tilalmi_jarmuszerelvennyelbehajtanitilos">No towed caravans!</string>
     <string name="tilalmi_jobbrabekanyarodnitilos">No turn right!</string>
     <string name="tilalmi_kerekparralbehajtanitilos">No entry with pedal cycles!</string>
+    <string name="tilalmi_motorosrollerrelbehajtanitilos">No entry for motor scooters (figure 49/a). The ban covers both low-powered and high-powered motor scooters.\n\nA motor scooter has at least two wheels, is steered on one axle, carries its rider only while standing, and is mechanically powered. The definition is not limited to electric drive and sets no watt limit. A scooter ridden seated is not a motor scooter. A motor scooter is not a motor vehicle. A person pushing it is not its driver and, on the carriageway, keeps to the right side of the direction of travel.\n\nLow-powered means it cannot exceed 25 km/h on level ground by itself. No driving licence is required. It follows the rules and signs for cycles. It must use a cycle track, a cycle lane, or a bus lane where the sign allows cycles, when one is provided. Otherwise it uses the hard shoulder or a shoulder suitable for cycling, or, where the road and traffic allow it, the right edge of the carriageway outside a built-up area and on a main road. In a built-up area, if the carriageway is unsuitable for cycling, it may use the pavement without hindering pedestrians, at no more than 10 km/h. Where a cycle track or a shared footway and cycle track follows the road, it must use that. On a shared footway and cycle track it must not hinder pedestrians. Its own speed cap is 25 km/h. Where the facility limit is lower, 20 km/h on a shared footway and cycle track and 10 km/h on the pavement, the lower limit applies. The rider must be at least 14. Under 18 the rider wears a fastened cycle helmet or a motorcycle helmet. No alcohol from drink may be in the body. At night and in poor visibility a white lamp to the front, a red lamp to the rear, and a reflector are required, and outside a built-up area a reflective vest as well. A scooter hired for a fee, in a defined service area, through a digital platform, to a user registered in advance, is limited to 20 km/h. The decree does not grant a helmet exemption for a hired scooter.\n\nHigh-powered means it can exceed 25 km/h on level ground by itself. It follows the rules for a two-wheeled moped. The rider must be at least 16 and wears a fastened motorcycle helmet at any age. In Hungary it may be ridden with a driving licence valid for any international category. Category M includes it after the age of 16. Expiry of the licence medical validity does not by itself prohibit riding it. Its general speed limit is that of a moped, 40 km/h. In a built-up area it must not use a cycle lane. It may use a cycle track outside a built-up area unless a sign forbids it. The 10 km/h pavement exception for cycles does not apply to it. No alcohol from drink may be in the body, under the general rule for drivers.\n\nOn either scooter it is forbidden to carry a passenger, to tow a cycle trailer or any other trailer, and to tow the motor scooter itself. Cycle signs apply to the low-powered scooter as appropriate. The Cyclists warning also covers motor scooter riders, including the plate for their crossing traffic. On the supplementary plate under Give way that referred to cycle traffic, the word cyclist becomes vehicle. The decree does not require a number plate, a roadworthiness test, or compulsory insurance.</string>
     <string name="tilalmi_segedmotorossalbehajtanitilos">No mopeds. Mopeds and similar two-wheelers shown on the sign must not enter.</string>
     <string name="tilalmi_kezikocsivalbemennitilos">No entry with handcart!</string>
     <string name="tilalmi_kornyezetvedelmiovezet">Environment zone!</string>
@@ -164,8 +166,8 @@
     <string name="tilalmi_robbanotuzveszanyszalljarmuvelbehajtanitilos">No explosives! No vehicles which carrying explosives!</string>
     <string name="tilalmi_sebessegkorlatozasvege">End of the maxumum speed limit!</string>
     <string name="tilalmi_tehergepkocsivalbehajtanitilos">No goods vehicles!</string>
-    <string name="tilalmi_tehergepkocsivaleloznitilos">No overtaking with goods vehicles! No overtaking those goods vehicles which gross weight over than 3500kg!</string>
-    <string name="tilalmi_tehergepkocsivaleloznitilos75">No overtaking with goods vehicles! No overtaking those goods vehicles which gross weight over than 7.5t!</string>
+    <string name="tilalmi_tehergepkocsivaleloznitilos">No overtaking with goods vehicles! Goods vehicles over 3500 kg, tractors, agricultural tractors, slow vehicles, and combinations of those with a trailer must not overtake. The ban does not cover overtaking a two-wheeled motorcycle, moped, cycle, motor scooter, animal-drawn vehicle or handcart, or a tram on the track in the middle of the road.</string>
+    <string name="tilalmi_tehergepkocsivaleloznitilos75">No overtaking with goods vehicles! Where the sign shows a weight, the ban applies only above that gross weight, and to tractors, agricultural tractors and slow vehicles above it. The ban does not cover overtaking a two-wheeled motorcycle, moped, cycle, motor scooter, animal-drawn vehicle or handcart, or a tram on the track in the middle of the road.</string>
     <string name="tilalmi_tehergepkocsivaleloznitilovege">End of overtaking restriction for goods vehicles!</string>
     <string name="tilalmi_varakoznitilos">No waiting!</string>
     <string name="tilalmi_veszelyesanyagotszalljarmuvelbehajtanitilos">No entry with vehicles which carrying dangerous goods!</string>
@@ -187,7 +189,7 @@
     <string name="veszely_gyermekek">Children going to or from school!</string>
     <string name="veszely_haziallatok">Cattle crossing ahead!</string>
     <string name="veszely_kavicsfelverodes">Loose stones!</string>
-    <string name="veszely_kerekparosok">Pedal cycle route crossing or joining road ahead!</string>
+    <string name="veszely_kerekparosok">Pedal cycle route crossing or joining road ahead! The warning covers cyclists and motor scooter riders, including their crossing traffic.</string>
     <string name="veszely_utatkeresztezokerekparut">Pedal cycle route crossing!</string>
     <string name="veszely_kompatkelesnyithatohid">Opening or swing bridge!</string>
     <string name="veszely_koomlas">Risk of falling of fallen rocks!</string>

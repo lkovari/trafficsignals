@@ -15,13 +15,14 @@
     <string name="previous_sign">Előző</string>
     <string name="next_sign">Következő</string>
     <string name="about_appname">Magyar Közlekedési Jelzések</string>
-    <string name="about_description">Böngéssze a magyar KRESZ táblákat kategóriák szerint. Egy kategória megnyitása után megjelennek a csoport táblái, egy táblára koppintva pedig a nagy kép és a leírás. A zászlókkal magyar és angol (GB jelzéskönyv) között válthat.</string>
+    <string name="about_description">Böngéssze a magyar KRESZ táblákat kategóriák szerint. Egy kategória megnyitása után megjelennek a csoport táblái, egy táblára koppintva pedig a nagy kép és a leírás. A zászlókkal magyar és angol (GB jelzéskönyv) között válthat. A katalógus az 1/1975. (II. 5.) KPM–BM rendelet. A motoros roller a 682/2026. (XII. 4.) Korm. rendelettel 2027. január 1-jétől hatályos.</string>
     <string name="about_author">Szerző: Kőváry László</string>
-    <string name="about_artwork">Minden kép és ábra, tábla és diagram a magyar KRESZ táblagyűjtemények és a Wikimedia Commons SVG közúti jelzésábrái alapján készült. A rendőri jelzések, a sávjelző fények és egyes útburkolati jelek eredeti oktatási ábrák. Ahol nem volt megfelelő ábra, az eredeti raszteres kép maradt.</string>
+    <string name="about_artwork">Minden kép és ábra, tábla és diagram a magyar KRESZ táblagyűjtemények és a Wikimedia Commons SVG közúti jelzésábrái alapján készült. A rendőri jelzések, a sávjelző fények és egyes útburkolati jelek eredeti oktatási ábrák. Ahol nem volt megfelelő ábra, az eredeti raszteres kép maradt. A motoros rollerrel behajtani tilos tábla a Magyar Közút ábrája.</string>
     <string name="about_kresz_label">Hivatalos KRESZ jogszabály</string>
     <string name="about_watermark">(Véletlenszerűen a képeken látszik egy vízjel: (c) KL ☺ amely az egykori saját vízjelem L mint László K mint Kővári)</string>
     <string name="about_source_label">Eredeti forrás</string>
     <string name="kresz_paragraph">KRESZ %s</string>
+    <string name="kresz_in_force_from">2027. január 1-jétől hatályos.</string>
     <string name="about_copyright_prefix">Copyright</string>
     <string name="about_copyright_holder">2011 - 2026 Kővári László</string>
     <string name="about_privacy_policy">Adatvédelmi tájékoztató</string>
@@ -123,7 +124,7 @@
     <string name="tilalmi_autobusszalbehajtanitilos">Autóbusszal behajtani tilos!</string>
     <string name="tilalmi_balrabekanyarodnitilos">Balra bekanyarodni tilos!</string>
     <string name="tilalmi_behajtanitilos">Behajtani tilos!</string>
-    <string name="tilalmi_eloznitilos">Előzni tilos! A tilalom nem vonatkozik kétkerekű motorkerékpárnak, segédmotoros kerékpárnak, kerékpárnak, állati erővel vont járműnek és kézikocsinak gépjárművel való előzésére, továbbá az úttest közepén haladó villamos előzésére.</string>
+    <string name="tilalmi_eloznitilos">Előzni tilos! A tilalom nem vonatkozik kétkerekű motorkerékpár, kétkerekű segédmotoros kerékpár, kétkerekű kerékpár, motoros roller, állati erővel vont jármű és kézikocsi gépjárművel való előzésére, segédmotoros kerékpár, kerékpár, motoros roller, állati erővel vont jármű és kézikocsi segédmotoros kerékpárral való előzésére, továbbá az úttest közepén haladó villamos, autóbusz vagy trolibusz előzésére.</string>
     <string name="tilalmi_elozesitilalomvege">Előzési tilalom vége!</string>
     <string name="tilalmi_gyalogoskozlekedesetilos">Gyalogosok közlekedése tilos!</string>
     <string name="tilalmi_gepjarmuvelmgvlassujbehajtanitilos">Gépjárművel, kivéve kétkerekű motorkerékpárt, mezőgazdasági vontatóval lassújárművel behajtani tilos!</string>
@@ -131,6 +132,7 @@
     <string name="tilalmi_jarmuszerelvennyelbehajtanitilos">Járműszerelvénnyel behajtani tilos!</string>
     <string name="tilalmi_jobbrabekanyarodnitilos">Jobbra bekanyarodni tilos!</string>
     <string name="tilalmi_kerekparralbehajtanitilos">Kerékpárral behajtani tilos!</string>
+    <string name="tilalmi_motorosrollerrelbehajtanitilos">Motoros rollerrel behajtani tilos (49/a. ábra). A tilalom a kis és a nagy teljesítményű motoros rollerre egyaránt vonatkozik.\n\nMotoros roller a legalább kétkerekű, egy tengelyén kormányozott, a vezetőjét kizárólag állva szállító, gépi meghajtású jármű. A fogalom nem kötődik elektromos hajtáshoz, és nincs wattkorlát. Az ülve vezetett robogó nem motoros roller. A motoros roller nem gépjármű. Aki tolja, nem vezető: az úttesten a menetirány szerinti jobb oldalon halad.\n\nKis teljesítményű az, amely sík úton önerőből 25 km/h fölé nem képes. Vezetői engedély nem kell. A kerékpáros szabályok és jelzések szerint közlekedik. Kerékpárúton, kerékpársávon, illetve a jelzett autóbusz-forgalmi sávon kell haladnia, ha van ilyen. Ha nincs: leállósávon vagy kerékpározásra alkalmas útpadkán, illetve ha az út- és forgalmi viszonyok engedik, lakott területen kívül és főútvonalon az úttest jobb szélén. Lakott területen, ha az úttest kerékpározásra alkalmatlan, a járdán a gyalogosok zavarása nélkül, legfeljebb 10 km/h-val mehet. Ha az út mellett kerékpárutat vagy gyalog- és kerékpárutat jelöltek ki, azon kell közlekednie. Gyalog- és kerékpárúton a gyalogost nem akadályozhatja. Saját sebességplafonja 25 km/h. Ahol a létesítmény határa alacsonyabb, gyalog- és kerékpárúton 20 km/h, járdán 10 km/h, az alacsonyabb érvényes. 14 éves kortól használható. 18 éves kor alatt becsatolt kerékpáros fejvédő sisak vagy motorkerékpár-bukósisak kell. Alkohol nem lehet a szervezetében. Éjjel és korlátozott látási viszonyok között előre fehér, hátra piros lámpa és fényvisszaverő kell, lakott területen kívül fényvisszaverő mellény is. A meghatározott szolgáltatási területen, díj ellenében, digitális felületen, előzetesen regisztrált felhasználóknak adott bérroller legfeljebb 20 km/h-val mehet. A rendelet sisak alóli felmentést a bérrollerre nem mond ki.\n\nNagy teljesítményű az, amely sík úton önerőből 25 km/h fölé képes. A kétkerekű segédmotoros kerékpár szabályai szerint közlekedik. 16 éves kortól, életkortól függetlenül becsatolt motorkerékpár-bukósisakkal. Belföldön bármely nemzetközi kategóriára érvényes vezetői engedéllyel vezethető. Az M kategória is tartalmazza, a 16. életév betöltése után. A vezetői engedély lejárt egészségügyi érvényessége önmagában nem zárja ki a vezetését. Általános sebességhatára a segédmotoros kerékpáré, 40 km/h. Lakott területen kerékpársávon nem mehet. Kerékpárutat lakott területen kívül használhat, ha tábla nem tiltja. A járda 10 km/h-s kerékpáros kivétele rá nem vonatkozik. Alkohol a járművezetőkre szóló általános tilalom szerint nem lehet a szervezetében.\n\nMindkettővel tilos személyt szállítani, kerékpár-utánfutót vagy egyéb vontatmányt vontatni, és a motoros rollert vontatni is tilos. A kerékpáros jelzéseket a kis rollernél megfelelően alkalmazni kell. A Kerékpárosok veszélytábla a rolleresekre is figyelmeztet, a keresztirányú forgalmat jelző kiegészítése is. Az Elsőbbségadás kötelező alatti, kerékpáros közlekedésre utaló kiegészítő táblán a kerékpáros szó jármű szóra változik. A rendelet rendszámot, műszaki vizsgát és kötelező biztosítást nem ír elő.</string>
     <string name="tilalmi_segedmotorossalbehajtanitilos">Segédmotoros kerékpárral behajtani tilos!</string>
     <string name="tilalmi_kezikocsivalbemennitilos">Kézikocsival bemenni tilos!</string>
     <string name="tilalmi_kornyezetvedelmiovezet">Környezetvédelmi övezet!</string>
@@ -161,8 +163,8 @@
     <string name="tilalmi_robbanotuzveszanyszalljarmuvelbehajtanitilos">Tűzveszélyes vagy robbanóanyagot szállító járművel behajtani tilos!</string>
     <string name="tilalmi_sebessegkorlatozasvege">Sebességkorlátozás vége!</string>
     <string name="tilalmi_tehergepkocsivalbehajtanitilos">Tehergépkocsival behajtani tilos!</string>
-    <string name="tilalmi_tehergepkocsivaleloznitilos">Tehergépkocsival előzni tilos! 3500kg-ot meghaladó megengedett legnagyobb összsúlyu tehergépkocsival előzni tilos!</string>
-    <string name="tilalmi_tehergepkocsivaleloznitilos75">Tehergépkocsival előzni tilos! 3500kg-ot meghaladó megengedett legnagyobb összsúlyu tehergépkocsival előzni tilos! A megadott legnagyobb össztömegű tehergépkocsikra vonatkozik!</string>
+    <string name="tilalmi_tehergepkocsivaleloznitilos">Tehergépkocsival előzni tilos! 3500 kg-ot meghaladó megengedett legnagyobb össztömegű tehergépkocsival, vontatóval, mezőgazdasági vontatóval és lassú járművel, valamint az ezekből és pótkocsiból álló szerelvénnyel előzni tilos. A tilalom nem vonatkozik kétkerekű motorkerékpár, segédmotoros kerékpár, kerékpár, motoros roller, állati erővel vont jármű és kézikocsi előzésére, továbbá az úttest közepén levő vágányon haladó villamos előzésére.</string>
+    <string name="tilalmi_tehergepkocsivaleloznitilos75">Tehergépkocsival előzni tilos! A táblán szereplő össztömeg feletti tehergépkocsira, vontatóra, mezőgazdasági vontatóra és lassú járműre vonatkozik. A tilalom nem vonatkozik kétkerekű motorkerékpár, segédmotoros kerékpár, kerékpár, motoros roller, állati erővel vont jármű és kézikocsi előzésére, továbbá az úttest közepén levő vágányon haladó villamos előzésére.</string>
     <string name="tilalmi_tehergepkocsivaleloznitilovege">Tehergépkocsival előzni tilos vége!</string>
     <string name="tilalmi_varakoznitilos">Várakozni tilos!</string>
     <string name="tilalmi_veszelyesanyagotszalljarmuvelbehajtanitilos">Veszélyes anyagot szállító járművel behajtani tilos!</string>
@@ -184,7 +186,7 @@
     <string name="veszely_gyermekek">Gyermekek!</string>
     <string name="veszely_haziallatok">Háziállatok!</string>
     <string name="veszely_kavicsfelverodes">Kavicsfelverődés!</string>
-    <string name="veszely_kerekparosok">Kerékpárosok!</string>
+    <string name="veszely_kerekparosok">Kerékpárosok! A jelzés a kerékpárosok és a motoros rolleresek közlekedésére, valamint a keresztirányú kerékpáros és motoros rolleres forgalomra figyelmeztet.</string>
     <string name="veszely_utatkeresztezokerekparut">Utat keresztező kerékpárút!</string>
     <string name="veszely_kompatkelesnyithatohid">Kompátkelés vagy nyitható híd!</string>
     <string name="veszely_koomlas">Kőomlás!</string>

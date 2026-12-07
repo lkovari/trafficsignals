@@ -42,6 +42,7 @@ import com.lkovari.mobile.apps.trafficsignals.R
 import com.lkovari.mobile.apps.trafficsignals.data.SignCatalog
 import com.lkovari.mobile.apps.trafficsignals.data.SignCategory
 import com.lkovari.mobile.apps.trafficsignals.data.TrafficSign
+import com.lkovari.mobile.apps.trafficsignals.data.matchesSignQuery
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -51,18 +52,22 @@ fun SignGridScreen(
     onSign: (TrafficSign) -> Unit
 ) {
     val context = LocalContext.current
+    val inForceFrom = stringResource(R.string.kresz_in_force_from)
     var query by rememberSaveable { mutableStateOf("") }
     val signs = SignCatalog.signsIn(category)
     val filtered = if (query.isBlank()) {
         signs
     } else {
-        val needle = query.trim().lowercase()
         signs.filter { sign ->
             val name = sign.nameRes
-            context.getString(sign.titleRes).lowercase().contains(needle) ||
-                (name != null && context.getString(name).lowercase().contains(needle)) ||
-                sign.kreszParagraph.lowercase().contains(needle) ||
-                context.getString(R.string.kresz_paragraph, sign.kreszParagraph).lowercase().contains(needle)
+            matchesSignQuery(
+                query = query,
+                title = context.getString(sign.titleRes),
+                name = if (name == null) null else context.getString(name),
+                paragraph = sign.kreszParagraph,
+                paragraphLabel = context.getString(R.string.kresz_paragraph, sign.kreszParagraph),
+                inForceFrom = if (sign.inForceFrom2027) inForceFrom else null
+            )
         }
     }
     Scaffold(

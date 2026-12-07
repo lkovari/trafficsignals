@@ -4,9 +4,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -64,8 +62,7 @@ fun SignDetailScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(inner)
-                .verticalScroll(rememberScrollState())
-                .padding(20.dp),
+                .padding(horizontal = 20.dp, vertical = 12.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Image(
@@ -73,26 +70,40 @@ fun SignDetailScreen(
                 contentDescription = stringResource(sign.nameRes ?: sign.titleRes),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .aspectRatio(1f),
+                    .height(200.dp),
                 contentScale = ContentScale.Fit
             )
-            Spacer(modifier = Modifier.height(20.dp))
             val nameRes = sign.nameRes
-            if (nameRes != null) {
-                Text(
-                    text = stringResource(nameRes),
-                    style = MaterialTheme.typography.titleLarge,
-                    modifier = Modifier.fillMaxWidth()
-                )
-                Spacer(modifier = Modifier.height(8.dp))
+            val name = if (nameRes == null) null else stringResource(nameRes)
+            val title = stringResource(sign.titleRes)
+            val paragraph = stringResource(R.string.kresz_paragraph, sign.kreszParagraph)
+            val inForceFrom = if (sign.inForceFrom2027) {
+                stringResource(R.string.kresz_in_force_from)
+            } else {
+                null
+            }
+            val detail = buildString {
+                if (name != null) {
+                    append(name)
+                    append("\n\n")
+                }
+                append(title)
+                append("\n\n")
+                append(paragraph)
+                if (inForceFrom != null) {
+                    append("\n\n")
+                    append(inForceFrom)
+                }
             }
             Text(
-                text = stringResource(sign.titleRes) + "\n\n" +
-                    stringResource(R.string.kresz_paragraph, sign.kreszParagraph),
+                text = detail,
                 style = MaterialTheme.typography.bodyLarge,
-                modifier = Modifier.fillMaxWidth()
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(top = 12.dp, bottom = 12.dp)
             )
-            Spacer(modifier = Modifier.height(24.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(12.dp)

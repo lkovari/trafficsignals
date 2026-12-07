@@ -15,6 +15,8 @@ Versioning matches `versionName` **2.0.0** / `versionCode` **2** (minSdk 24, tar
 
 ### Added
 
+- No entry for motor scooters (KRESZ figure 49/a, 14. § (1) v/1.) in regulatory signs, after no entry for pedal cycles. The diagram is Magyar Közút 119.svg. English and Hungarian text states the full 682/2026. (XII. 4.) riding rules and stays valid from 1 January 2027 without a later edit.
+- Sign detail, About and the licence screen keep the picture or title and the bottom actions fixed; only the long text scrolls.
 - Hungarian and GB flag buttons on the home and About top bars switch language immediately; until then Hungarian is used only for a Hungarian device locale.
 - Police signals category (KRESZ 6–7. §): arm signals, stop disc, stop from a moving police vehicle, and flagman.
 - Everyday/exam signs A-026, C-006, C-024, C-041, D-005, D-006, D-007, D-011, D-012, E-028, E-029, G-401.
@@ -24,6 +26,8 @@ Versioning matches `versionName` **2.0.0** / `versionCode` **2** (minSdk 24, tar
 
 ### Changed
 
+- No overtaking, no overtaking by goods vehicles (including the weight variant), and the cyclists warning keep their drawings. Both languages now include motor scooters, with one static line: “In force from 1 January 2027.” The unpublished full KRESZ draft (new road markings, police signals, and an except-scooters plate) is not added. The home grid is unchanged.
+- About names 1/1975. (II. 5.) KPM–BM, Decree 682/2026, and Magyar Közút for the scooter sign, in English and Hungarian.
 - About logo is larger so the app icon is easier to see.
 - Police-signal drawings show cars, stop marks and turn paths; grid tiles use short names and the detail screen leads with the name then the rule.
 - Every sign and signal description cites the matching KRESZ paragraph of 1/1975. (II. 5.) KPM–BM.

@@ -10,6 +10,20 @@ A catalog of Hungarian KRESZ traffic signs, grouped in nine categories on a 3×3
 
 **Privacy policy:** https://lkovari.github.io/KLHome/assets/bigfiles/trafficsignals-privacy-policy.html — Hungarian when the browser locale is Hungarian, English otherwise (EN/HU toggle on the page). Source: [docs/privacy-policy.html](docs/privacy-policy.html).
 
+## Legal basis
+
+The catalog follows **1/1975. (II. 5.) KPM–BM** (the KRESZ in force). **Government Decree 682/2026. (XII. 4.)** adds motor scooters and is in force from **1 January 2027**. That text is already the catalog text: one English sentence and one Hungarian sentence, “In force from 1 January 2027.” / “2027. január 1-jétől hatályos.” There is no follow-up catalog change scheduled for that day.
+
+What the decree adds here:
+
+- **No entry for motor scooters** (figure 49/a, KRESZ 14. § (1) v/1.) in the existing regulatory-sign category, directly after no entry for pedal cycles. The home grid does not gain a category; traffic lights stay alone on the last row. The drawing is Magyar Közút’s [119.svg](https://internet.kozut.hu/kresz-tablak-jelzeskepei/svg/119.svg), snapped to SignRed, not a hand drawing. The square draft plate 489.svg is not used.
+- Overtaking bans (figures 32, 33 and 33/a) and the cyclists warning (figure 95/b) keep their drawings. Their descriptions, in both languages, include motor scooters. The cyclists sign keeps its name.
+- The sign description states the full riding rules of the decree: the standing, mechanically powered definition, that it is not a motor vehicle, where each class may ride, helmets, alcohol, lights, the 25 km/h and hired 20 km/h caps, the moped 40 km/h cap, category M and medical-validity expiry, passengers and towing. The decree does not require a plate, a roadworthiness test, or compulsory insurance. The unpublished draft ages, speeds and watt limit are not included.
+
+The unpublished full KRESZ draft is not in the catalog: no school zone, kindergarten zone, cycle street, new road markings, new police signals, micromobility signs, or an “except motor scooters” plate. The cross-traffic plate and the give-way-for-cycles sign in the catalog are not figures 95/c and 10/a, so their drawings and titles are unchanged; crossing scooter traffic is stated on the cyclists warning.
+
+Every new or changed string the phone shows is in `values/strings.xml` (English) and `values-hu/strings.xml` (Hungarian).
+
 ---
 
 ## Open in Android Studio

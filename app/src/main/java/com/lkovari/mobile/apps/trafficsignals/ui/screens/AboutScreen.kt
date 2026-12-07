@@ -12,7 +12,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.outlined.Copyright
@@ -55,11 +56,6 @@ fun AboutScreen(
     val sourceUrl = stringResource(R.string.about_source_url)
     val privacyUrl = stringResource(R.string.about_privacy_url)
     val kreszUrl = stringResource(R.string.about_kresz_url)
-    val bodyAutoSize = TextAutoSize.StepBased(
-        minFontSize = 10.sp,
-        maxFontSize = 13.sp,
-        stepSize = 0.25.sp
-    )
     Scaffold(
         contentWindowInsets = WindowInsets.safeDrawing,
         topBar = {
@@ -106,33 +102,40 @@ fun AboutScreen(
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
-                Text(
-                    text = stringResource(R.string.about_description),
+                Column(
                     modifier = Modifier
-                        .weight(1f, fill = false)
-                        .fillMaxWidth(),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 14.sp),
-                    textAlign = TextAlign.Center,
-                    overflow = TextOverflow.Ellipsis,
-                    autoSize = bodyAutoSize
-                )
-                Text(
-                    text = stringResource(R.string.about_author),
-                    style = MaterialTheme.typography.bodySmall,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
-                Text(
-                    text = stringResource(R.string.about_artwork),
-                    modifier = Modifier
-                        .weight(1f, fill = false)
-                        .fillMaxWidth(),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 14.sp),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                    overflow = TextOverflow.Ellipsis,
-                    autoSize = bodyAutoSize
-                )
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = stringResource(R.string.about_description),
+                        modifier = Modifier.fillMaxWidth(),
+                        style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = stringResource(R.string.about_author),
+                        style = MaterialTheme.typography.bodySmall,
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = stringResource(R.string.about_artwork),
+                        modifier = Modifier.fillMaxWidth(),
+                        style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center
+                    )
+                    Text(
+                        text = stringResource(R.string.about_watermark),
+                        modifier = Modifier.fillMaxWidth(),
+                        style = MaterialTheme.typography.bodySmall.copy(lineHeight = 18.sp),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center
+                    )
+                }
                 Text(
                     text = stringResource(R.string.about_kresz_label),
                     style = MaterialTheme.typography.labelLarge,
@@ -153,17 +156,6 @@ fun AboutScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clickable { uriHandler.openUri(kreszUrl) }
-                )
-                Text(
-                    text = stringResource(R.string.about_watermark),
-                    modifier = Modifier
-                        .weight(0.8f, fill = false)
-                        .fillMaxWidth(),
-                    style = MaterialTheme.typography.bodySmall.copy(lineHeight = 14.sp),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                    overflow = TextOverflow.Ellipsis,
-                    autoSize = bodyAutoSize
                 )
                 Text(
                     text = stringResource(R.string.about_source_label),

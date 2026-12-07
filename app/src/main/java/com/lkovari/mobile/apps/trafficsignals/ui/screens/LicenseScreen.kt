@@ -12,7 +12,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.windowInsetsPadding
-import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
@@ -22,7 +23,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.lkovari.mobile.apps.trafficsignals.R
 import com.lkovari.mobile.apps.trafficsignals.ui.theme.SignRed
 import com.lkovari.mobile.apps.trafficsignals.ui.theme.SignYellow
@@ -60,14 +60,10 @@ fun LicenseScreen(
         Text(
             text = stringResource(R.string.license),
             modifier = Modifier
-                .weight(1f, fill = false)
-                .fillMaxWidth(),
-            style = MaterialTheme.typography.bodyMedium,
-            autoSize = TextAutoSize.StepBased(
-                minFontSize = 11.sp,
-                maxFontSize = 14.sp,
-                stepSize = 0.25.sp
-            )
+                .weight(1f)
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState()),
+            style = MaterialTheme.typography.bodyMedium
         )
         Spacer(modifier = Modifier.height(10.dp))
         Row(
