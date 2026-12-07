@@ -13,6 +13,10 @@ from palette import SIGN_BLUE, SIGN_RED, WHITE, local_range
 
 
 def remove_lk_watermark(image: Image.Image) -> Image.Image:
+    return remove_grey_lk_watermark(remove_blue_lk_watermark(image))
+
+
+def remove_blue_lk_watermark(image: Image.Image) -> Image.Image:
     arr = np.array(image.convert("RGB"))
     h, w = arr.shape[:2]
     r = arr[:, :, 0].astype(np.int16)
@@ -73,6 +77,54 @@ def remove_lk_watermark(image: Image.Image) -> Image.Image:
             elif (not white[y, x]) and (not blue[y, x]) and row_white >= 0.45:
                 out[y, x] = WHITE
     return Image.fromarray(out, mode="RGB")
+
+
+def remove_grey_lk_watermark(image: Image.Image) -> Image.Image:
+    alpha = image.getchannel("A") if "A" in image.getbands() else None
+    arr = np.array(image.convert("RGB"))
+    h, w = arr.shape[:2]
+    r = arr[:, :, 0].astype(np.int16)
+    g = arr[:, :, 1].astype(np.int16)
+    b = arr[:, :, 2].astype(np.int16)
+    chroma = np.maximum(np.maximum(r, g), b) - np.minimum(np.minimum(r, g), b)
+    lum = 0.299 * r + 0.587 * g + 0.114 * b
+    if float((chroma < 24).mean()) < 0.62:
+        return image
+    y_lim = min(h, max(28, int(round(h * 0.36))))
+    x_lim = min(w, max(40, int(round(w * 0.70))))
+    grey = chroma <= 8
+    if int(grey[:y_lim, :x_lim].sum()) < 30:
+        return image
+    bg = np.median(arr[:y_lim, :x_lim][grey[:y_lim, :x_lim]], axis=0)
+    bg_lum = float(0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2])
+    white = lum >= 205
+    yellow = (r > 165) & (g > 130) & (b < 150) & ((r + g) > (b * 2))
+    black = lum < 40
+    fringe = (b >= r + 12) & (chroma >= 10) & (chroma <= 70) & (lum > bg_lum + 8) & (lum < 215)
+    fringe[y_lim:] = False
+    fringe[:, x_lim:] = False
+    fringe &= ~white & ~yellow & ~black
+    if int(fringe.sum()) < 10:
+        return image
+    ys, xs = np.where(fringe)
+    y0 = max(0, int(ys.min()) - 2)
+    y1 = min(y_lim, int(ys.max()) + 3)
+    x0 = max(0, int(xs.min()) - 2)
+    x1 = min(x_lim, int(xs.max()) + 3)
+    if (y1 - y0) * (x1 - x0) > 0.18 * h * w:
+        return image
+    box = np.zeros((h, w), dtype=bool)
+    box[y0:y1, x0:x1] = True
+    ghost = box & (((b >= r + 6) & (chroma >= 6)) | ((lum > bg_lum + 14) & (chroma < 30)))
+    ghost &= ~white & ~yellow & ~black
+    if int(ghost.sum()) < 10:
+        return image
+    out = arr.copy()
+    out[ghost] = np.clip(bg, 0, 255).astype(np.uint8)
+    cleaned = Image.fromarray(out, mode="RGB")
+    if alpha is not None:
+        cleaned.putalpha(alpha)
+    return cleaned
 
 
 def snap_raster_photo(image: Image.Image) -> Image.Image:

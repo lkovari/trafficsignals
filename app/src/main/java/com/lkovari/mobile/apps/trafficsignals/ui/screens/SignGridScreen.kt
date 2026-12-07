@@ -22,7 +22,6 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -42,7 +41,8 @@ import com.lkovari.mobile.apps.trafficsignals.R
 import com.lkovari.mobile.apps.trafficsignals.data.SignCatalog
 import com.lkovari.mobile.apps.trafficsignals.data.SignCategory
 import com.lkovari.mobile.apps.trafficsignals.data.TrafficSign
-import com.lkovari.mobile.apps.trafficsignals.data.matchesSignQuery
+import com.lkovari.mobile.apps.trafficsignals.ui.SignSearchField
+import com.lkovari.mobile.apps.trafficsignals.ui.matches
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -58,17 +58,7 @@ fun SignGridScreen(
     val filtered = if (query.isBlank()) {
         signs
     } else {
-        signs.filter { sign ->
-            val name = sign.nameRes
-            matchesSignQuery(
-                query = query,
-                title = context.getString(sign.titleRes),
-                name = if (name == null) null else context.getString(name),
-                paragraph = sign.kreszParagraph,
-                paragraphLabel = context.getString(R.string.kresz_paragraph, sign.kreszParagraph),
-                inForceFrom = if (sign.inForceFrom2027) inForceFrom else null
-            )
-        }
+        signs.filter { sign -> sign.matches(context, query, inForceFrom) }
     }
     Scaffold(
         contentWindowInsets = WindowInsets.safeDrawing,
@@ -91,14 +81,10 @@ fun SignGridScreen(
                 .fillMaxSize()
                 .padding(inner)
         ) {
-            OutlinedTextField(
-                value = query,
-                onValueChange = { query = it },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                singleLine = true,
-                label = { Text(stringResource(R.string.search_signs)) }
+            SignSearchField(
+                query = query,
+                onQueryChange = { query = it },
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
             )
             if (filtered.isEmpty()) {
                 Text(

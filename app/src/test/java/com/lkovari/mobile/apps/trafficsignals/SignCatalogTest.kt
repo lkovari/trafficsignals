@@ -60,7 +60,14 @@ class SignCatalogTest {
                 assertTrue(key, hungarian.contains(key))
             }
         }
-        listOf("kresz_paragraph", "kresz_in_force_from", "about_kresz_label").forEach { key ->
+        listOf(
+            "kresz_paragraph",
+            "kresz_in_force_from",
+            "about_kresz_label",
+            "license",
+            "license_short",
+            "license_read_full"
+        ).forEach { key ->
             assertTrue(key, english.contains(key))
             assertTrue(key, hungarian.contains(key))
         }

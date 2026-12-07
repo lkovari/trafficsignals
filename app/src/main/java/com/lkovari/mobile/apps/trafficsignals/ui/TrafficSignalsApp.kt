@@ -20,9 +20,11 @@ import com.lkovari.mobile.apps.trafficsignals.data.LanguagePreferences
 import com.lkovari.mobile.apps.trafficsignals.data.LicensePreferences
 import com.lkovari.mobile.apps.trafficsignals.data.SignCatalog
 import com.lkovari.mobile.apps.trafficsignals.data.SignCategory
+import com.lkovari.mobile.apps.trafficsignals.data.signIndex
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.AboutScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.CategoryListScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.LicenseScreen
+import com.lkovari.mobile.apps.trafficsignals.ui.screens.MissingSignScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.SignDetailScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.SignGridScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.theme.TrafficSignalsTheme
@@ -115,6 +117,9 @@ private fun TrafficSignalsNav(
                 onCategory = { category ->
                     navController.navigate("category/${category.name}")
                 },
+                onSign = { sign ->
+                    navController.navigate("sign/${sign.category.name}/${sign.id}")
+                },
                 onAbout = { navController.navigate("about") }
             )
         }
@@ -138,20 +143,24 @@ private fun TrafficSignalsNav(
                 navArgument("id") { type = NavType.StringType }
             )
         ) { entry ->
-            val category = SignCategory.valueOf(entry.arguments?.getString("category").orEmpty())
+            val category = SignCategory.entries.firstOrNull { item ->
+                item.name == entry.arguments?.getString("category").orEmpty()
+            }
             val id = entry.arguments?.getString("id").orEmpty()
-            val signs = SignCatalog.signsIn(category)
-            val index = signs.indexOfFirst { sign -> sign.id == id }
-            SignDetailScreen(
-                signs = signs,
-                index = if (index >= 0) index else 0,
-                onBack = { navController.popBackStack() },
-                onSelect = { sign ->
-                    navController.navigate("sign/${sign.category.name}/${sign.id}") {
-                        popUpTo("sign/${category.name}/$id") { inclusive = true }
+            val signs = if (category == null) emptyList() else SignCatalog.signsIn(category)
+            val index = signIndex(signs, id)
+            if (category == null || index == null) {
+                MissingSignScreen(onBack = { navController.popBackStack() })
+            } else {
+                SignDetailScreen(
+                    signs = signs,
+                    initialIndex = index,
+                    onBack = { navController.popBackStack() },
+                    onOpenSign = { sign ->
+                        navController.navigate("sign/${sign.category.name}/${sign.id}")
                     }
-                }
-            )
+                )
+            }
         }
         composable("about") {
             AboutScreen(

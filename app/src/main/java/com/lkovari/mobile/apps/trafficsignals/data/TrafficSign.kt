@@ -19,8 +19,13 @@ data class TrafficSign(
     val imageRes: Int,
     val titleRes: Int,
     val nameRes: Int? = null,
-    val inForceFrom2027: Boolean = false
+    val inForceFrom2027: Boolean = false,
+    val relatedIds: List<String> = emptyList(),
+    val confusedIds: List<String> = emptyList()
 ) {
     val kreszParagraph: String
         get() = KreszCitation.forId(id)
+
+    val kreszCode: String?
+        get() = KreszCode.forId(id)
 }
