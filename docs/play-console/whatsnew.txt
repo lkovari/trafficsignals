@@ -2,21 +2,22 @@ Release name (Play, not shown to users):
 2.0.0 (2)
 
 What's new — max 500 characters per language.
+Test and release → the release → Release notes → Add language for hu-HU.
 
 <en-US>
 New rewrite of Hungarian Traffic Signals.
 
-• Nine KRESZ categories with search
+• Ten KRESZ categories with search (400+ signs)
 • Full-size sign and description
-• English by default; Hungarian if the phone language is Hungarian
+• English or Hungarian via flags on home and About
 • Sharper sign diagrams from official-style tables
 </en-US>
 
 <hu-HU>
 Újraírt Magyar Közlekedési Jelzések.
 
-• Kilenc KRESZ-kategória kereséssel
+• Tíz KRESZ-kategória kereséssel (400+ tábla)
 • Nagyított tábla és leírás
-• Angol alapból; magyar, ha a telefon nyelve magyar
+• Angol vagy magyar a kezdőképernyő és a Névjegy zászlóival
 • Élesebb táblaábrák a hivatalos jellegű táblagyűjteményekből
 </hu-HU>

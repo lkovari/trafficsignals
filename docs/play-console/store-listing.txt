@@ -1,0 +1,99 @@
+Google Play — default store listing (copy-paste).
+Grow users → Store presence → Store listings → Create default store listing.
+
+Fill English first, Save, then Manage translations → Add your own translation → Hungarian.
+Save after each language. Graphics: upload EN screenshots on English; switch to Hungarian and replace with HU screenshots (same 01–04 order).
+
+Icon (both languages): docs/play-console/icon.png (512×512)
+Feature graphic (both languages): docs/play-console/feature-graphic.png (1024×500)
+
+Tags (max 5): Education, Driving, Auto & vehicles, Reference. Not Public transport.
+
+Privacy policy:
+https://lkovari.github.io/KLHome/assets/bigfiles/trafficsignals-privacy-policy.html
+
+==============================================================================
+en-US
+==============================================================================
+
+App name (max 30):
+Hungarian Traffic Signals
+
+Short description (max 80):
+400+ Hungarian KRESZ signs in 10 categories. Search, offline, EN/HU.
+
+Full description (max 4000):
+A catalog of Hungarian KRESZ traffic signs and signals — over 400 entries in 10 categories. Open a category, search, then tap a sign for a full-size image and description.
+
+Works fully offline. No account, no ads, no tracking.
+
+Categories
+• Police signals (10)
+• Type of route signs (8)
+• Priority governing signs (9)
+• Instruction signs (45)
+• Regulatory signs (49)
+• Warning signs (70)
+• Information signs (123)
+• Additional signs (63)
+• Road markings (29)
+• Traffic signals (20)
+
+Language
+English by default. Switch to Hungarian with the flags on the home and About screens. If the phone language is Hungarian, the app starts in Hungarian.
+
+Artwork is based on Hungarian KRESZ tables and Wikimedia Commons SVG road-sign diagrams. Police signals, lane-use lights and some road markings are original educational drawings.
+
+Official KRESZ text: https://net.jogtar.hu/jogszabaly?docid=97500001.KPM
+Privacy policy: https://lkovari.github.io/KLHome/assets/bigfiles/trafficsignals-privacy-policy.html
+
+Copyright 2011–2026 László Kővári
+
+Phone screenshots (this language, in order):
+docs/play-console/screenshots/en/01-home.png
+docs/play-console/screenshots/en/02-about.png
+docs/play-console/screenshots/en/03-information-signs.png
+docs/play-console/screenshots/en/04-road-markings.png
+
+==============================================================================
+hu-HU
+==============================================================================
+
+App name (max 30):
+Magyar Közlekedési Jelzések
+
+Short description (max 80):
+400+ magyar KRESZ-tábla 10 kategóriában. Keresés, offline, HU/EN.
+
+Full description (max 4000):
+Magyar KRESZ táblák és jelzések katalógusa — több mint 400 tétel 10 kategóriában. Nyiss egy kategóriát, keress, majd koppints egy táblára a nagy képhez és a leíráshoz.
+
+Teljesen offline. Nincs fiók, nincs hirdetés, nincs követés.
+
+Kategóriák
+• Rendőri jelzések (10)
+• Útvonaltípust jelző táblák (8)
+• Elsőbbséget szabályozó táblák (9)
+• Utasítást adó táblák (45)
+• Tilalmi táblák (49)
+• Veszélyt jelző táblák (70)
+• Tájékoztatást adó táblák (123)
+• Kiegészítő táblák (63)
+• Útburkolati jelek (29)
+• Fényjelző készülék (20)
+
+Nyelv
+Alapból angol. A kezdőképernyőn és a Névjegyen a zászlóval magyarra váltasz. Magyar telefonnyelvnél a magyar a kiindulás.
+
+Az ábrák a magyar KRESZ táblagyűjtemények és a Wikimedia Commons SVG közúti jelzései alapján készültek. A rendőri jelzések, a sávjelző fények és egyes útburkolati jelek eredeti oktatási ábrák.
+
+Hivatalos KRESZ: https://net.jogtar.hu/jogszabaly?docid=97500001.KPM
+Adatvédelmi tájékoztató: https://lkovari.github.io/KLHome/assets/bigfiles/trafficsignals-privacy-policy.html
+
+Copyright 2011–2026 Kővári László
+
+Phone screenshots (this language, in order):
+docs/play-console/screenshots/hu/01-home.png
+docs/play-console/screenshots/hu/02-about.png
+docs/play-console/screenshots/hu/03-information-signs.png
+docs/play-console/screenshots/hu/04-road-markings.png

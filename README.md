@@ -26,7 +26,7 @@ A catalog of Hungarian KRESZ traffic signs, grouped in nine categories on a 3×3
 
 ## Release signing
 
-Copy `keystore.properties` from `sensors-s` (same EKL upload key, alias `ekldroidapps`). The file is gitignored.
+Play App Signing upload key (not the old EKL delivery key): copy `keystore.properties` from `/Users/kovarilaszlo/android-keystores/y2026/trafficsignals/` (alias `trafficsignalsupload`). The file is gitignored.
 
 ```bash
 ./gradlew assembleRelease   # signed APK: app/build/outputs/apk/release/app-release.apk
@@ -83,7 +83,10 @@ python3 tools/sign-art/render_launcher.py
 | [docs/play-console/privacy-policy.html](docs/play-console/privacy-policy.html) | Same policy, Play Console folder |
 | [docs/RELEASE-NOTES-en.md](docs/RELEASE-NOTES-en.md) | Initial release notes (English) |
 | [docs/RELEASE-NOTES-hu.md](docs/RELEASE-NOTES-hu.md) | Kezdeti kiadási megjegyzések (magyar) |
+| [docs/play-console/store-listing.txt](docs/play-console/store-listing.txt) | Play default listing: EN/HU name, short/full description, screenshot order |
 | [docs/play-console/whatsnew.txt](docs/play-console/whatsnew.txt) | Play Console EN/HU what’s-new |
-| [docs/icon.png](docs/icon.png) | Play high-res icon (512×512) |
-| [docs/feature-graphic.png](docs/feature-graphic.png) | Play feature graphic (1024×500) |
-| [docs/play-console/feature-graphic.png](docs/play-console/feature-graphic.png) | Same feature graphic for the Play Console folder |
+| [docs/play-console/icon.png](docs/play-console/icon.png) | Play high-res icon (512×512) |
+| [docs/icon.png](docs/icon.png) | Same icon |
+| [docs/play-console/feature-graphic.png](docs/play-console/feature-graphic.png) | Play feature graphic (1024×500) |
+| [docs/feature-graphic.png](docs/feature-graphic.png) | Same feature graphic |
+| [docs/play-console/screenshots/](docs/play-console/screenshots/) | Phone screenshots 1080×1920 (en/ and hu/, 01–04) |
