@@ -22,9 +22,9 @@
     <string name="previous_sign">Previous</string>
     <string name="next_sign">Next</string>
     <string name="about_appname">Hungarian Traffic Signals</string>
-    <string name="about_description">Browse Hungarian KRESZ traffic signs by category. Open a category to see every sign in that group, then tap a sign for a full-size image and description. Use the flags to switch Hungarian and English (from a GB traffic-sign book). The catalog follows 1/1975. (II. 5.) KPM–BM. Motor-scooter rules of Government Decree 682/2026. (XII. 4.) are in force from 1 January 2027.</string>
+    <string name="about_description">Browse Hungarian KRESZ traffic signs by category. Open a category to see every sign in that group, then tap a sign for a full-size image and description. Use the flags to switch Hungarian and English (from a GB traffic-sign book). The catalog follows 1/1975. (II. 5.) KPM–BM. Motor-scooter rules of Government Decree 682/2026. (XII. 4.) are in force from 1 January 2027. Some signs also list the plate shown with them and the signs they are often confused with. A supplementary plate is shown under the main sign; the other links open that sign.</string>
     <string name="about_author">Author: László Kőváry</string>
-    <string name="about_artwork">All images and illustrations, signs and diagrams based on Hungarian KRESZ tables and Wikimedia Commons SVG road-sign diagrams. Police-signal, lane-use light and some road-marking drawings are original educational diagrams. Original raster artwork is kept where no matching diagram was available. The no-entry sign for motor scooters is the Magyar Közút diagram.</string>
+    <string name="about_artwork">All images and illustrations, signs and diagrams based on Hungarian KRESZ tables and Wikimedia Commons SVG road-sign diagrams. Police-signal, lane-use light and some road-marking drawings are original educational diagrams. Original raster artwork is kept where no matching diagram was available. The no-entry sign for motor scooters, the distance and hazard-length plates, the open cycle lane, the school-bus children sign and the end of traffic control are Magyar Közút diagrams.</string>
     <string name="about_kresz_label">Official KRESZ regulation</string>
     <string name="about_kresz_url" translatable="false">https://net.jogtar.hu/jogszabaly?docid=97500001.KPM</string>
     <string name="about_watermark">(A watermark may appear at random on some images: (c) KL ☺ — that is my former personal watermark, L for László, K for Kővári)</string>
@@ -277,10 +277,14 @@
     <string name="tajekoztato_parkoloparkolaskotelezomodja">Parking place. The additional plate demonstrate how, Vehicles may be parked partially on the verge or footway.</string>
     <string name="tajekoztato_parkoloparkometer">Parking place where the duration of parking controlled by parking meter only the time range shown on the additional plate</string>
     <string name="tajekoztato_parkoloparkoloora">Parking place where the parking duration limited which shown on the additional plate.</string>
+    <string name="tajekoztato_neheztehergepkocsivarakozohely">Parking place for heavy goods vehicles under a traffic restriction (figure 112/a). A heavy goods vehicle is a lorry, tractor or combination over 7.5 tonnes. The 7.5 t on the sign is an example.</string>
+    <string name="tajekoztato_neheztehergepkocsivarakozohelytavolsag">Parking place for heavy goods vehicles under a traffic restriction, with a distance (figure 112/b). The 3.5 km is an example. The place is reserved for vehicles over 7.5 tonnes.</string>
     <string name="kulonleges_parkolasiovezet">parking zone</string>
     <string name="kulonleges_parkolasiovezetvege">End of parking zone</string>
     <string name="tajekoztato_kerekparsav">Pedal cycle lane</string>
     <string name="tajekoztato_kerekparsavvege">End of pedal cycle lane</string>
+    <string name="tajekoztato_nyitottkerekparsav">Advisory cycle lane (figure 117/g). A one-way lane on the carriageway for cyclists. Another vehicle may use it when needed to pass alongside. A right turn is made from this lane.</string>
+    <string name="tajekoztato_nyitottkerekparsavvege">End of advisory cycle lane (figure 117/h).</string>
     <string name="tajekoztato_autobuszforgalmisav">Buss lane</string>
     <string name="tajekoztato_kerekparosalltalhasznalhatoautobuszforgalmisav">Buss lane which may use for pedal cycles too</string>
     <string name="tajekoztato_kapaszkodosav">Climbing lane</string>
@@ -307,6 +311,8 @@
     <string name="tajekoztato_nyithatohid">Bridge opening</string>
     <string name="tajekoztato_rendorseg">Police station. Blue square facility sign pointing to a police station or police post.</string>
     <string name="tajekoztato_kozutiforgalomellenorzese">Traffic control ahead. Speed camera, checkpoint or other traffic enforcement may be in operation.</string>
+    <string name="tajekoztato_kozutiforgalomellenorzesenekvege">End of traffic control (Annex 2, figure 37). Marks the end of a stretch where average speed is checked.</string>
+    <string name="tajekoztato_gyermekszallitas">Children on board (figure 160/a). A sign at least 40 cm square on the front and rear of a bus carrying children or a school bus. While that bus is stopped on a road too narrow for two lines of traffic and the driver shows both front and both rear indicators together, do not overtake it, and oncoming traffic must not pass it.</string>
     <string name="tajekoztato_repuloter">Airport</string>
     <string name="tajekoztato_szalloda">Hotel</string>
     <string name="tajekoztato_taborozasrakijelolthely">Selected for camping</string>
@@ -323,6 +329,8 @@
     <string name="tajekoztato_maganut">Private road! It means this road closed to public traffic!</string>
     <string name="tajekoztato_utiranyelorejelzotabla">Junction ahead between two primary road</string>
     <string name="tajekoztato_utiranyjelzotabla">Junction ahead between two non primary road</string>
+    <string name="tajekoztato_kerekparosutiranyjelzo">Cycle direction sign (figure 142/a). The place names and the kilometres are examples.</string>
+    <string name="tajekoztato_kerekparosutiranyjelzobicikli">Cycle direction sign (figure 142/b). The route number K-1, the place names and the arrows are examples.</string>
     <string name="tajekoztato_utiranyjelzotablaz">Road directional signs</string>
     <string name="tajekoztato_utiranyjelzotablaz300">Road directional signs</string>
     <string name="tajekoztato_utiranyjelzotablavas">Junction ahead to right with level crossing with barrier</string>
@@ -342,10 +350,13 @@
     <string name="tajekoztato_utvonalmegerositotabla">Route Confirmation panel</string>
     <string name="tajekoztato_utvonalmegerositotablahn">Route Confirmation panel</string>
     <string name="tajekoztato_sielesrealkalmashely">Selected place for skiing</string>
+    <string name="tajekoztato_berelhetofahaz">Cabin for hire (Annex 2, figure 14).</string>
+    <string name="tajekoztato_jelzettturistaut">Waymarked footpath or forest fitness trail (Annex 2, figure 28).</string>
+    <string name="tajekoztato_lovaglas">Horse riding (Annex 2, figure 31).</string>
     <string name="kulonleges_besorolasirend3">Lane directions. Use the lane that matches the direction you will take at the junction.</string>
     <string name="kulonleges_forgalmisavoklegkisebbsebessege">Minimum speed per lane. Keep at least the speed shown for your lane.</string>
     <string name="kulonleges_gyalogosovezetvege">End of pedestrian zone</string>
-    <string name="kulonleges_kerekparoskozvetlenkapcsolat">A sign may be used to direct cyclists to a signal-controlled crossing</string>
+    <string name="kulonleges_kerekparoskozvetlenkapcsolat">Indirect cycle link (figure 116/a). A cyclist turning left dismounts and crosses from the right side of the road being crossed.</string>
     <string name="kulonleges_kiegeszitosavkezdete50">Traffic lane divide ahead, on right begin the additional traffic lane</string>
     <string name="kulonleges_kiegeszitosavvege50">End of additional traffic lane</string>
     <string name="kulonleges_korhaz">Hospital</string>
@@ -371,9 +382,9 @@
     <string name="kulonleges_parkoloamegjeloltjarmunek">Parking lot for the vehicles which shown</string>
     <string name="kulonleges_parkoloelorejelzes">Distance to place of Park and ride</string>
     <string name="kulonleges_parkolohaz">Parking hause</string>
-    <string name="kulonleges_utmelettikerekparut">Pedal cycle lane on right side of the route.</string>
-    <string name="kulonleges_utmelettikerekparutkezdete">Traffic lane divide ahead, on right begin of pedal cycles lane</string>
-    <string name="kulonleges_utmelettikerekparutvege">Right side of the route  end of pedal cycle lane</string>
+    <string name="kulonleges_utmelettikerekparut">Cycle track beside the road (figure 117/e). The track runs beside the carriageway in both directions.</string>
+    <string name="kulonleges_utmelettikerekparutkezdete">Cycle track beside the road (figure 117/d). The track begins beside the carriageway.</string>
+    <string name="kulonleges_utmelettikerekparutvege">End of the cycle track beside the road (figure 117/f).</string>
     <string name="kiegeszito_balesetveszely">Danger, possible accident</string>
     <string name="kiegeszito_dijfizetes">Toll road</string>
     <string name="kiegeszito_dijfizetesikotelezettseg">Toll road, Matrica/Vignette, Video control</string>
@@ -437,6 +448,9 @@
     <string name="kiegeszito_kiveveengedely">Except with a permit. The restriction does not apply if you have the shown authorization.</string>
     <string name="kiegeszito_kiveveszemelygepkocsi">Except cars. The restriction does not apply to passenger cars.</string>
     <string name="kiegeszito_kivevemozgaskorlatozott">Except disabled badge holders. The restriction does not apply to vehicles with a disabled permit.</string>
+    <string name="kiegeszito_kivevetomegkozlekedes">Except ..... (public-transport operator). The dots stand for the operator’s name. Under “No entry from either direction”, the named vehicles, bicycles and animal-drawn vehicles may enter.</string>
+    <string name="kiegeszito_tavolsag">Distance (figure 96). The metres on the plate are an example. Under a warning sign it shows a shorter distance to the hazard. Without this plate the distance is 250–500 m on a motorway, 150–250 m outside a built-up area and 50–100 m inside one. On an advance sign it shows the distance to the sign ahead.</string>
+    <string name="kiegeszito_veszelyhossza">Length of the hazard (figure 97). The words between the two upward arrows say how far the hazard continues. The number is an example. Under the “Children” sign, where this plate marks the stretch, the speed limit is 30 km/h unless other signs say otherwise.</string>
     <string name="utburkolat_terelovonal">Barrier line, imaginary line bisecting the road, to separate the traffic lanes, do not go continuously on it</string>
     <string name="utburkolat_zarovonal">White line, to separate the traffic lanes, must not cross and not be affected.</string>
     <string name="utburkolat_megallasitilalomsargavonal">Solid yellow line along the edge of the carriageway. Stopping is prohibited beside it.</string>
@@ -464,6 +478,7 @@
     <string name="utburkolat_veszelyeshelyrefigyelmeztetovonalvasutiatkelo">Warning line for dangerous place level crossing</string>
     <string name="utburkolat_veszelyesteruletvarakoznitilosezenahelyen">Dangerous place no stop or waiting</string>
     <string name="utburkolat_kerekparosnyom">Shown suggested directions for pedal cycles</string>
+    <string name="utburkolat_kerekparoskijeloltuttest">Carriageway designated for cyclists (figure 158/i). A yellow cycle symbol on the road.</string>
     <string name="utburkolat_kerekparsav">Pedal cycles lane</string>
     <string name="utburkolat_ideiglenesmunkakmiatthaladasiirany">Prediction of the shown direction which shown for temporary works</string>
     <string name="fenyjelzo_piros">Red means stop! Wait behind the stop line on the carriageway until green shows.</string>

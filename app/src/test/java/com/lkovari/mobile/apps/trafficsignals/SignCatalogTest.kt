@@ -32,11 +32,11 @@ class SignCatalogTest {
         assertEquals(45, SignCatalog.signsIn(SignCategory.Mandatory).size)
         assertEquals(50, SignCatalog.signsIn(SignCategory.Prohibitory).size)
         assertEquals(70, SignCatalog.signsIn(SignCategory.Warning).size)
-        assertEquals(123, SignCatalog.signsIn(SignCategory.Information).size)
-        assertEquals(63, SignCatalog.signsIn(SignCategory.Additional).size)
-        assertEquals(29, SignCatalog.signsIn(SignCategory.RoadMarking).size)
+        assertEquals(134, SignCatalog.signsIn(SignCategory.Information).size)
+        assertEquals(66, SignCatalog.signsIn(SignCategory.Additional).size)
+        assertEquals(30, SignCatalog.signsIn(SignCategory.RoadMarking).size)
         assertEquals(20, SignCatalog.signsIn(SignCategory.TrafficLight).size)
-        assertEquals(427, SignCatalog.signs.size)
+        assertEquals(442, SignCatalog.signs.size)
     }
 
     @Test

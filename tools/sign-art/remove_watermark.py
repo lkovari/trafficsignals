@@ -13,7 +13,7 @@ from palette import SIGN_BLUE, SIGN_RED, WHITE, local_range
 
 
 def remove_lk_watermark(image: Image.Image) -> Image.Image:
-    return remove_grey_lk_watermark(remove_blue_lk_watermark(image))
+    return remove_grey_residue(remove_grey_lk_watermark(remove_blue_lk_watermark(image)))
 
 
 def remove_blue_lk_watermark(image: Image.Image) -> Image.Image:
@@ -125,6 +125,42 @@ def remove_grey_lk_watermark(image: Image.Image) -> Image.Image:
     if alpha is not None:
         cleaned.putalpha(alpha)
     return cleaned
+
+
+def remove_grey_residue(image: Image.Image) -> Image.Image:
+    arr = np.array(image.convert("RGBA"))
+    rgb = arr[:, :, :3]
+    height, width = rgb.shape[:2]
+    red = rgb[:, :, 0].astype(np.int16)
+    green = rgb[:, :, 1].astype(np.int16)
+    blue = rgb[:, :, 2].astype(np.int16)
+    luma = 0.299 * red + 0.587 * green + 0.114 * blue
+    chroma = np.maximum(np.maximum(red, green), blue) - np.minimum(np.minimum(red, green), blue)
+    if float((chroma < 24).mean()) < 0.62:
+        return image
+    white = luma >= 205
+    yellow = (red > 160) & (green > 140) & (blue < 170) & ((red + green) > blue * 2) & (chroma >= 12)
+    black = luma < 45
+    protected = white | yellow | black
+    grey = (chroma <= 14) & (luma > 40) & (luma < 200) & ~protected
+    top = max(8, int(round(height * 0.5)))
+    sample = grey[:top]
+    if int(sample.sum()) < 40:
+        return image
+    background = np.median(rgb[:top][sample], axis=0)
+    background_luma = float(0.299 * background[0] + 0.587 * background[1] + 0.114 * background[2])
+    pale = (luma >= background_luma + 40) & (luma < 200) & (chroma <= 8)
+    tinted = (blue >= red + 8) & (chroma >= 6) & (chroma <= 50) & (luma > background_luma + 4) & (luma < 200)
+    dirt = (pale | tinted) & ~protected
+    dirt[top:] = False
+    count = int(dirt.sum())
+    if count < 8 or count > 0.02 * height * width:
+        return image
+    if float(luma[dirt].std()) > 35:
+        return image
+    arr = arr.copy()
+    arr[dirt, :3] = np.clip(background, 0, 255).astype(np.uint8)
+    return Image.fromarray(arr, mode="RGBA")
 
 
 def snap_raster_photo(image: Image.Image) -> Image.Image:

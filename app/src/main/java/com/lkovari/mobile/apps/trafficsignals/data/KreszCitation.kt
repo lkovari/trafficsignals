@@ -371,6 +371,7 @@ object KreszCitation {
         "utburkolat_kerekparut" -> "18. § (1) p/1."
         "utburkolat_kerekparsav" -> "18. § (4)"
         "utburkolat_kerekparosnyom" -> "18. § (9)"
+        "utburkolat_kerekparoskijeloltuttest" -> "18. § (1) p/2."
         "utburkolat_varakozastilalmaazxhelyen" -> "18. § (1) s)"
         "utburkolat_veszelyesteruletvarakoznitilosezenahelyen" -> "18. § (3)"
         "utburkolat_ideiglenesmunkakmiatthaladasiirany" -> "18. § (8)"
@@ -395,6 +396,17 @@ object KreszCitation {
         "fenyjelzo_savfoglaltsagzoldnyil" -> "9. § (8) a)"
         "fenyjelzo_savfoglaltsagsarganyil" -> "9. § (8) b)"
         "fenyjelzo_kerekparos" -> "9. § (1) b)"
+
+        "kiegeszito_kivevetomegkozlekedes" -> "14. § (14)"
+        "kiegeszito_tavolsag" -> "16. § (2)"
+        "kiegeszito_veszelyhossza" -> "16. § (3)"
+        "tajekoztato_nyitottkerekparsav" -> "17. § (1) g/6."
+        "tajekoztato_nyitottkerekparsavvege" -> "17. § (1) g/7."
+        "tajekoztato_gyermekszallitas" -> "20. § (6)"
+        "tajekoztato_neheztehergepkocsivarakozohely",
+        "tajekoztato_neheztehergepkocsivarakozohelytavolsag" -> "17. § (1) e/1."
+        "tajekoztato_kerekparosutiranyjelzo",
+        "tajekoztato_kerekparosutiranyjelzobicikli" -> "17. § (1) x/1."
 
         else -> when {
             id.startsWith("tajekoztato_") || id.startsWith("kulonleges_") -> "17. § (2)"

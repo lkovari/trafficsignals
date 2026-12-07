@@ -149,6 +149,222 @@ class SignSearchTest {
         assertNull(SignCatalog.signById("tilalmi_motorosrollerrelbehajtanitilos")?.kreszCode)
     }
 
+    @Test
+    fun namedPairsPointBothWaysAndLeaveTheRestEmpty() {
+        assertMutualConfused(
+            "elsobseg_elsobsegadaskotelezo",
+            "elsobseg_alljelsobsegadaskotelezo"
+        )
+        assertMutualConfused(
+            "tilalmi_eloznitilos",
+            "tilalmi_tehergepkocsivaleloznitilos",
+            "tilalmi_tehergepkocsivaleloznitilos75"
+        )
+        assertMutualConfused(
+            "tilalmi_kerekparralbehajtanitilos",
+            "tilalmi_motorosrollerrelbehajtanitilos"
+        )
+        val crossing = SignCatalog.signById("kulonleges_gyalogosatkelohely")
+        assertTrue(crossing?.relatedIds?.contains("utburkolat_gyalogosatkelohely") == true)
+        assertTrue(crossing?.relatedIds?.contains("kiegeszito_gyalogosathaladasbalra") == true)
+        assertTrue(crossing?.relatedIds?.contains("kiegeszito_gyalogosathaladasjobbra") == true)
+        assertEquals(
+            listOf("kulonleges_gyalogosatkelohely"),
+            SignCatalog.signById("utburkolat_gyalogosatkelohely")?.relatedIds
+        )
+        assertEquals(
+            listOf("kulonleges_gyalogosatkelohely"),
+            SignCatalog.signById("kiegeszito_gyalogosathaladasbalra")?.relatedIds
+        )
+        val giveWay = SignCatalog.signById("elsobseg_elsobsegadaskotelezo")
+        assertFalse(giveWay?.relatedIds?.contains("elsobseg_elsobsegadaskotelezovastag") == true)
+        assertFalse(giveWay?.confusedIds?.contains("elsobseg_elsobsegadaskotelezovastag") == true)
+        assertFalse(giveWay?.confusedIds?.contains("elsobseg_elsobsegadaskotelezoelorejelzes") == true)
+        val entry = SignCatalog.signById("tilalmi_behajtanitilos")
+        assertTrue(entry?.relatedIds?.contains("kiegeszito_kivevetaxi") == true)
+        assertTrue(entry?.relatedIds?.contains("kiegeszito_idoszak") == true)
+        assertTrue(entry?.relatedIds?.contains("kiegeszito_mgvontatoreszere") == true)
+        assertTrue(entry?.relatedIds?.contains("kiegeszito_kornyezetvedelmimatricaszine") == true)
+        val period = SignCatalog.signById("kiegeszito_idoszak")
+        assertTrue(period?.relatedIds?.contains("tilalmi_behajtanitilos") == true)
+        assertTrue(period?.relatedIds?.contains("tilalmi_megallnitilos") == true)
+        assertTrue(period?.relatedIds?.contains("tilalmi_varakoznitilos") == true)
+        assertTrue(period?.relatedIds?.contains("tilalmi_sebessegkorlatozas30") == true)
+        assertFalse(period?.relatedIds?.contains("kiegeszito_idotartam") == true)
+        val stopping = SignCatalog.signById("tilalmi_megallnitilos")
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_idotartam") == true)
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_kivevemozgaskorlatozott") == true)
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_tilalomkezdete") == true)
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_tilalomvege") == true)
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_kerekbilincs") == true)
+        assertTrue(stopping?.relatedIds?.contains("kiegeszito_elszallitas") == true)
+        assertFalse(stopping?.relatedIds?.contains("kiegeszito_kivevetaxi") == true)
+        assertEquals(
+            listOf("tilalmi_megallnitilos", "tilalmi_varakoznitilos"),
+            SignCatalog.signById("kiegeszito_kerekbilincs")?.relatedIds
+        )
+        val mainRoad = SignCatalog.signById("utvonaltipus_foutvonalkezdete")
+        assertEquals(10, mainRoad?.relatedIds?.size)
+        assertTrue(mainRoad?.relatedIds?.contains("kiegeszito_foutvonalvonalvezetese") == true)
+        assertTrue(mainRoad?.relatedIds?.contains("kiegeszito_foutvonalvonalvezetese10") == true)
+        assertEquals(
+            listOf("utvonaltipus_foutvonalkezdete"),
+            SignCatalog.signById("kiegeszito_foutvonalvonalvezetese2")?.relatedIds
+        )
+        assertEquals(
+            listOf("tajekoztato_nyitottkerekparsavvege"),
+            SignCatalog.signById("tajekoztato_nyitottkerekparsav")?.relatedIds
+        )
+        assertEquals(
+            listOf("tajekoztato_nyitottkerekparsav"),
+            SignCatalog.signById("tajekoztato_nyitottkerekparsavvege")?.relatedIds
+        )
+        assertEquals(
+            listOf("tajekoztato_kozutiforgalomellenorzesenekvege"),
+            SignCatalog.signById("tajekoztato_kozutiforgalomellenorzese")?.relatedIds
+        )
+        assertEquals(
+            listOf("kiegeszito_veszelyhossza"),
+            SignCatalog.signById("veszely_gyermekek")?.relatedIds
+        )
+        assertEquals(
+            listOf("veszely_gyermekek"),
+            SignCatalog.signById("kiegeszito_veszelyhossza")?.relatedIds
+        )
+        assertEquals(
+            listOf("kiegeszito_kivevetomegkozlekedes"),
+            SignCatalog.signById("tilalmi_mindketiranybolbehajtanitilos")?.relatedIds
+        )
+        assertTrue(SignCatalog.signById("kiegeszito_tavolsag")?.relatedIds?.isEmpty() == true)
+        assertEquals(
+            listOf("tajekoztato_kerekparosutiranyjelzobicikli"),
+            SignCatalog.signById("tajekoztato_kerekparosutiranyjelzo")?.relatedIds
+        )
+        assertEquals(
+            listOf("tajekoztato_neheztehergepkocsivarakozohely"),
+            SignCatalog.signById("tajekoztato_neheztehergepkocsivarakozohelytavolsag")?.relatedIds
+        )
+        assertTrue(SignCatalog.signById("tajekoztato_lovaglas")?.relatedIds?.isEmpty() == true)
+        assertEquals(
+            listOf("kiegeszito_idoszak"),
+            SignCatalog.signById("tilalmi_sebessegkorlatozas30")?.relatedIds
+        )
+        val speedEnd = SignCatalog.signById("tilalmi_sebessegkorlatozasvege")
+        assertTrue(speedEnd?.relatedIds?.isEmpty() == true)
+        assertTrue(speedEnd?.confusedIds?.isEmpty() == true)
+        val linked = setOf(
+            "elsobseg_elsobsegadaskotelezo",
+            "elsobseg_alljelsobsegadaskotelezo",
+            "tilalmi_eloznitilos",
+            "tilalmi_tehergepkocsivaleloznitilos",
+            "tilalmi_tehergepkocsivaleloznitilos75",
+            "tilalmi_kerekparralbehajtanitilos",
+            "tilalmi_motorosrollerrelbehajtanitilos",
+            "kulonleges_gyalogosatkelohely",
+            "utburkolat_gyalogosatkelohely",
+            "tilalmi_behajtanitilos",
+            "tilalmi_megallnitilos",
+            "tilalmi_varakoznitilos",
+            "tilalmi_sebessegkorlatozas30",
+            "kiegeszito_idoszak",
+            "kiegeszito_idotartam",
+            "kiegeszito_kivevecelforgalom",
+            "kiegeszito_kivevetaxi",
+            "kiegeszito_kivevekerekpar",
+            "kiegeszito_kivevebusz",
+            "kiegeszito_kiveveengedely",
+            "kiegeszito_kiveveszemelygepkocsi",
+            "kiegeszito_kivevemozgaskorlatozott",
+            "kiegeszito_kivevearuszallitas",
+            "kiegeszito_szemelgepkocsikreszere",
+            "kiegeszito_tehergepkocsikreszere",
+            "kiegeszito_buszokreszere",
+            "kiegeszito_motorkerekparreszere",
+            "kiegeszito_segedmotorosreszere",
+            "kiegeszito_mgvontatoreszere",
+            "kiegeszito_kornyezetvedelmimatricaszine",
+            "kiegeszito_tilalomkezdete",
+            "kiegeszito_tilalomvege",
+            "kiegeszito_kerekbilincs",
+            "kiegeszito_elszallitas",
+            "kiegeszito_gyalogosathaladasbalra",
+            "kiegeszito_gyalogosathaladasjobbra",
+            "utvonaltipus_foutvonalkezdete",
+            "kiegeszito_foutvonalvonalvezetese",
+            "kiegeszito_foutvonalvonalvezetese2",
+            "kiegeszito_foutvonalvonalvezetese3",
+            "kiegeszito_foutvonalvonalvezetese4",
+            "kiegeszito_foutvonalvonalvezetese5",
+            "kiegeszito_foutvonalvonalvezetese6",
+            "kiegeszito_foutvonalvonalvezetese7",
+            "kiegeszito_foutvonalvonalvezetese8",
+            "kiegeszito_foutvonalvonalvezetese9",
+            "kiegeszito_foutvonalvonalvezetese10",
+            "tajekoztato_nyitottkerekparsav",
+            "tajekoztato_nyitottkerekparsavvege",
+            "tajekoztato_kozutiforgalomellenorzese",
+            "tajekoztato_kozutiforgalomellenorzesenekvege",
+            "veszely_gyermekek",
+            "kiegeszito_veszelyhossza",
+            "tilalmi_mindketiranybolbehajtanitilos",
+            "kiegeszito_kivevetomegkozlekedes",
+            "tajekoztato_kerekparosutiranyjelzo",
+            "tajekoztato_kerekparosutiranyjelzobicikli",
+            "tajekoztato_neheztehergepkocsivarakozohely",
+            "tajekoztato_neheztehergepkocsivarakozohelytavolsag"
+        )
+        SignCatalog.signs.filter { sign -> sign.id !in linked }.forEach { sign ->
+            assertTrue(sign.id, sign.relatedIds.isEmpty() && sign.confusedIds.isEmpty())
+        }
+    }
+
+    @Test
+    fun stackOnlyJoinsAMainSignWithItsSupplementaryPlate() {
+        val taxi = SignCatalog.stackOf("tilalmi_behajtanitilos", "kiegeszito_kivevetaxi")
+        assertEquals("tilalmi_behajtanitilos", taxi?.first?.id)
+        assertEquals("kiegeszito_kivevetaxi", taxi?.second?.id)
+        val reversed = SignCatalog.stackOf("kiegeszito_kivevetaxi", "tilalmi_behajtanitilos")
+        assertEquals("tilalmi_behajtanitilos", reversed?.first?.id)
+        assertNull(SignCatalog.stackOf("tilalmi_sebessegkorlatozasvege", "kiegeszito_idoszak"))
+        assertNull(SignCatalog.stackOf("tilalmi_sebessegkorlatozas30", "kiegeszito_idotartam"))
+        val waiting = SignCatalog.stackOf("kiegeszito_idotartam", "tilalmi_varakoznitilos")
+        assertEquals("tilalmi_varakoznitilos", waiting?.first?.id)
+        assertEquals("kiegeszito_idotartam", waiting?.second?.id)
+        val clamp = SignCatalog.stackOf("kiegeszito_kerekbilincs", "tilalmi_megallnitilos")
+        assertEquals("tilalmi_megallnitilos", clamp?.first?.id)
+        assertEquals("kiegeszito_kerekbilincs", clamp?.second?.id)
+        val alignment = SignCatalog.stackOf(
+            "kiegeszito_foutvonalvonalvezetese",
+            "utvonaltipus_foutvonalkezdete"
+        )
+        assertEquals("utvonaltipus_foutvonalkezdete", alignment?.first?.id)
+        assertEquals("kiegeszito_foutvonalvonalvezetese", alignment?.second?.id)
+        assertNull(SignCatalog.stackOf("utvonaltipus_foutvonalvege", "kiegeszito_foutvonalvonalvezetese"))
+        val length = SignCatalog.stackOf("veszely_gyermekek", "kiegeszito_veszelyhossza")
+        assertEquals("veszely_gyermekek", length?.first?.id)
+        assertEquals("kiegeszito_veszelyhossza", length?.second?.id)
+        val transit = SignCatalog.stackOf("kiegeszito_kivevetomegkozlekedes", "tilalmi_mindketiranybolbehajtanitilos")
+        assertEquals("tilalmi_mindketiranybolbehajtanitilos", transit?.first?.id)
+        assertNull(SignCatalog.stackOf("tajekoztato_nyitottkerekparsav", "tajekoztato_nyitottkerekparsavvege"))
+        val passLeft = SignCatalog.stackOf(
+            "kulonleges_gyalogosatkelohely",
+            "kiegeszito_gyalogosathaladasbalra"
+        )
+        assertEquals("kulonleges_gyalogosatkelohely", passLeft?.first?.id)
+        assertEquals("kiegeszito_gyalogosathaladasbalra", passLeft?.second?.id)
+        assertNull(SignCatalog.stackOf("kulonleges_gyalogosatkelohely", "utburkolat_gyalogosatkelohely"))
+        assertNull(SignCatalog.stackOf("elsobseg_elsobsegadaskotelezo", "elsobseg_alljelsobsegadaskotelezo"))
+        assertNull(SignCatalog.stackOf("tilalmi_behajtanitilos", "missing"))
+    }
+
+    private fun assertMutualConfused(vararg ids: String) {
+        ids.forEach { id ->
+            val sign = SignCatalog.signById(id)
+            val others = ids.filter { other -> other != id }
+            assertEquals(id, others.sorted(), sign?.confusedIds?.sorted())
+        }
+    }
+
     private fun catalogIds(query: String, strings: Map<String, String>): Set<String> {
         return SignCatalog.signs.filter { sign -> catalogHit(query, strings, sign.id) }.map { sign -> sign.id }.toSet()
     }

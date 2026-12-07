@@ -5,7 +5,7 @@ import com.lkovari.mobile.apps.trafficsignals.R
 object SignCatalog {
     val categories: List<SignCategory> = SignCategory.entries
 
-    val signs: List<TrafficSign> = listOf(
+    private val entries: List<TrafficSign> = listOf(
         TrafficSign(id = "rendori_karokoldalra", category = SignCategory.Police, imageRes = R.drawable.rendori_karokoldalra, titleRes = R.string.rendori_karokoldalra, nameRes = R.string.rendori_karokoldalra_name),
         TrafficSign(id = "rendori_karfuggoleges", category = SignCategory.Police, imageRes = R.drawable.rendori_karfuggoleges, titleRes = R.string.rendori_karfuggoleges, nameRes = R.string.rendori_karfuggoleges_name),
         TrafficSign(id = "rendori_balramogott", category = SignCategory.Police, imageRes = R.drawable.rendori_balramogott, titleRes = R.string.rendori_balramogott, nameRes = R.string.rendori_balramogott_name),
@@ -224,10 +224,14 @@ object SignCatalog {
         TrafficSign(id = "tajekoztato_parkoloparkolaskotelezomodja", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_parkoloparkolaskotelezomodja, titleRes = R.string.tajekoztato_parkoloparkolaskotelezomodja),
         TrafficSign(id = "tajekoztato_parkoloparkometer", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_parkoloparkometer, titleRes = R.string.tajekoztato_parkoloparkometer),
         TrafficSign(id = "tajekoztato_parkoloparkoloora", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_parkoloparkoloora, titleRes = R.string.tajekoztato_parkoloparkoloora),
+        TrafficSign(id = "tajekoztato_neheztehergepkocsivarakozohely", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_neheztehergepkocsivarakozohely, titleRes = R.string.tajekoztato_neheztehergepkocsivarakozohely),
+        TrafficSign(id = "tajekoztato_neheztehergepkocsivarakozohelytavolsag", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_neheztehergepkocsivarakozohelytavolsag, titleRes = R.string.tajekoztato_neheztehergepkocsivarakozohelytavolsag),
         TrafficSign(id = "kulonleges_parkolasiovezet", category = SignCategory.Information, imageRes = R.drawable.kulonleges_parkolasiovezet, titleRes = R.string.kulonleges_parkolasiovezet),
         TrafficSign(id = "kulonleges_parkolasiovezetvege", category = SignCategory.Information, imageRes = R.drawable.kulonleges_parkolasiovezetvege, titleRes = R.string.kulonleges_parkolasiovezetvege),
         TrafficSign(id = "tajekoztato_kerekparsav", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kerekparsav, titleRes = R.string.tajekoztato_kerekparsav),
         TrafficSign(id = "tajekoztato_kerekparsavvege", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kerekparsavvege, titleRes = R.string.tajekoztato_kerekparsavvege),
+        TrafficSign(id = "tajekoztato_nyitottkerekparsav", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_nyitottkerekparsav, titleRes = R.string.tajekoztato_nyitottkerekparsav),
+        TrafficSign(id = "tajekoztato_nyitottkerekparsavvege", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_nyitottkerekparsavvege, titleRes = R.string.tajekoztato_nyitottkerekparsavvege),
         TrafficSign(id = "tajekoztato_autobuszforgalmisav", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_autobuszforgalmisav, titleRes = R.string.tajekoztato_autobuszforgalmisav),
         TrafficSign(id = "tajekoztato_kerekparosalltalhasznalhatoautobuszforgalmisav", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kerekparosalltalhasznalhatoautobuszforgalmisav, titleRes = R.string.tajekoztato_kerekparosalltalhasznalhatoautobuszforgalmisav),
         TrafficSign(id = "tajekoztato_kapaszkodosav", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kapaszkodosav, titleRes = R.string.tajekoztato_kapaszkodosav),
@@ -254,6 +258,8 @@ object SignCatalog {
         TrafficSign(id = "tajekoztato_nyithatohid", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_nyithatohid, titleRes = R.string.tajekoztato_nyithatohid),
         TrafficSign(id = "tajekoztato_rendorseg", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_rendorseg, titleRes = R.string.tajekoztato_rendorseg),
         TrafficSign(id = "tajekoztato_kozutiforgalomellenorzese", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kozutiforgalomellenorzese, titleRes = R.string.tajekoztato_kozutiforgalomellenorzese),
+        TrafficSign(id = "tajekoztato_kozutiforgalomellenorzesenekvege", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kozutiforgalomellenorzesenekvege, titleRes = R.string.tajekoztato_kozutiforgalomellenorzesenekvege),
+        TrafficSign(id = "tajekoztato_gyermekszallitas", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_gyermekszallitas, titleRes = R.string.tajekoztato_gyermekszallitas),
         TrafficSign(id = "tajekoztato_repuloter", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_repuloter, titleRes = R.string.tajekoztato_repuloter),
         TrafficSign(id = "tajekoztato_szalloda", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_szalloda, titleRes = R.string.tajekoztato_szalloda),
         TrafficSign(id = "tajekoztato_taborozasrakijelolthely", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_taborozasrakijelolthely, titleRes = R.string.tajekoztato_taborozasrakijelolthely),
@@ -270,6 +276,8 @@ object SignCatalog {
         TrafficSign(id = "tajekoztato_maganut", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_maganut, titleRes = R.string.tajekoztato_maganut),
         TrafficSign(id = "tajekoztato_utiranyelorejelzotabla", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utiranyelorejelzotabla, titleRes = R.string.tajekoztato_utiranyelorejelzotabla),
         TrafficSign(id = "tajekoztato_utiranyjelzotabla", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utiranyjelzotabla, titleRes = R.string.tajekoztato_utiranyjelzotabla),
+        TrafficSign(id = "tajekoztato_kerekparosutiranyjelzo", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kerekparosutiranyjelzo, titleRes = R.string.tajekoztato_kerekparosutiranyjelzo),
+        TrafficSign(id = "tajekoztato_kerekparosutiranyjelzobicikli", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_kerekparosutiranyjelzobicikli, titleRes = R.string.tajekoztato_kerekparosutiranyjelzobicikli),
         TrafficSign(id = "tajekoztato_utiranyjelzotablaz", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utiranyjelzotablaz, titleRes = R.string.tajekoztato_utiranyjelzotablaz),
         TrafficSign(id = "tajekoztato_utiranyjelzotablaz300", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utiranyjelzotablaz300, titleRes = R.string.tajekoztato_utiranyjelzotablaz300),
         TrafficSign(id = "tajekoztato_utiranyjelzotablavas", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utiranyjelzotablavas, titleRes = R.string.tajekoztato_utiranyjelzotablavas),
@@ -289,6 +297,9 @@ object SignCatalog {
         TrafficSign(id = "tajekoztato_utvonalmegerositotabla", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utvonalmegerositotabla, titleRes = R.string.tajekoztato_utvonalmegerositotabla),
         TrafficSign(id = "tajekoztato_utvonalmegerositotablahn", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_utvonalmegerositotablahn, titleRes = R.string.tajekoztato_utvonalmegerositotablahn),
         TrafficSign(id = "tajekoztato_sielesrealkalmashely", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_sielesrealkalmashely, titleRes = R.string.tajekoztato_sielesrealkalmashely),
+        TrafficSign(id = "tajekoztato_berelhetofahaz", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_berelhetofahaz, titleRes = R.string.tajekoztato_berelhetofahaz),
+        TrafficSign(id = "tajekoztato_jelzettturistaut", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_jelzettturistaut, titleRes = R.string.tajekoztato_jelzettturistaut),
+        TrafficSign(id = "tajekoztato_lovaglas", category = SignCategory.Information, imageRes = R.drawable.tajekoztato_lovaglas, titleRes = R.string.tajekoztato_lovaglas),
         TrafficSign(id = "kulonleges_besorolasirend3", category = SignCategory.Information, imageRes = R.drawable.kulonleges_besorolasirend3, titleRes = R.string.kulonleges_besorolasirend3),
         TrafficSign(id = "kulonleges_forgalmisavoklegkisebbsebessege", category = SignCategory.Information, imageRes = R.drawable.kulonleges_forgalmisavoklegkisebbsebessege, titleRes = R.string.kulonleges_forgalmisavoklegkisebbsebessege),
         TrafficSign(id = "kulonleges_gyalogosovezetvege", category = SignCategory.Information, imageRes = R.drawable.kulonleges_gyalogosovezetvege, titleRes = R.string.kulonleges_gyalogosovezetvege),
@@ -384,6 +395,9 @@ object SignCatalog {
         TrafficSign(id = "kiegeszito_kiveveengedely", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_kiveveengedely, titleRes = R.string.kiegeszito_kiveveengedely),
         TrafficSign(id = "kiegeszito_kiveveszemelygepkocsi", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_kiveveszemelygepkocsi, titleRes = R.string.kiegeszito_kiveveszemelygepkocsi),
         TrafficSign(id = "kiegeszito_kivevemozgaskorlatozott", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_kivevemozgaskorlatozott, titleRes = R.string.kiegeszito_kivevemozgaskorlatozott),
+        TrafficSign(id = "kiegeszito_kivevetomegkozlekedes", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_kivevetomegkozlekedes, titleRes = R.string.kiegeszito_kivevetomegkozlekedes),
+        TrafficSign(id = "kiegeszito_tavolsag", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_tavolsag, titleRes = R.string.kiegeszito_tavolsag),
+        TrafficSign(id = "kiegeszito_veszelyhossza", category = SignCategory.Additional, imageRes = R.drawable.kiegeszito_veszelyhossza, titleRes = R.string.kiegeszito_veszelyhossza),
         TrafficSign(id = "utburkolat_terelovonal", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_terelovonal, titleRes = R.string.utburkolat_terelovonal),
         TrafficSign(id = "utburkolat_zarovonal", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_zarovonal, titleRes = R.string.utburkolat_zarovonal),
         TrafficSign(id = "utburkolat_megallasitilalomsargavonal", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_megallasitilalomsargavonal, titleRes = R.string.utburkolat_megallasitilalomsargavonal),
@@ -411,6 +425,7 @@ object SignCatalog {
         TrafficSign(id = "utburkolat_veszelyeshelyrefigyelmeztetovonalvasutiatkelo", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_veszelyeshelyrefigyelmeztetovonalvasutiatkelo, titleRes = R.string.utburkolat_veszelyeshelyrefigyelmeztetovonalvasutiatkelo),
         TrafficSign(id = "utburkolat_veszelyesteruletvarakoznitilosezenahelyen", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_veszelyesteruletvarakoznitilosezenahelyen, titleRes = R.string.utburkolat_veszelyesteruletvarakoznitilosezenahelyen),
         TrafficSign(id = "utburkolat_kerekparosnyom", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_kerekparosnyom, titleRes = R.string.utburkolat_kerekparosnyom),
+        TrafficSign(id = "utburkolat_kerekparoskijeloltuttest", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_kerekparoskijeloltuttest, titleRes = R.string.utburkolat_kerekparoskijeloltuttest),
         TrafficSign(id = "utburkolat_kerekparsav", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_kerekparsav, titleRes = R.string.utburkolat_kerekparsav),
         TrafficSign(id = "utburkolat_ideiglenesmunkakmiatthaladasiirany", category = SignCategory.RoadMarking, imageRes = R.drawable.utburkolat_ideiglenesmunkakmiatthaladasiirany, titleRes = R.string.utburkolat_ideiglenesmunkakmiatthaladasiirany),
         TrafficSign(id = "fenyjelzo_piros", category = SignCategory.TrafficLight, imageRes = R.drawable.fenyjelzo_piros, titleRes = R.string.fenyjelzo_piros),
@@ -434,6 +449,28 @@ object SignCatalog {
         TrafficSign(id = "fenyjelzo_savfoglaltsagsarganyil", category = SignCategory.TrafficLight, imageRes = R.drawable.fenyjelzo_savfoglaltsagsarganyil, titleRes = R.string.fenyjelzo_savfoglaltsagsarganyil),
         TrafficSign(id = "fenyjelzo_kerekparos", category = SignCategory.TrafficLight, imageRes = R.drawable.fenyjelzo_kerekparos, titleRes = R.string.fenyjelzo_kerekparos),
     )
+
+    val signs: List<TrafficSign> = entries.map { sign ->
+        sign.copy(
+            relatedIds = SignLinks.relatedIds(sign.id),
+            confusedIds = SignLinks.confusedIds(sign.id)
+        )
+    }
+
+    fun stackOf(firstId: String, secondId: String): Pair<TrafficSign, TrafficSign>? {
+        val first = signById(firstId) ?: return null
+        val second = signById(secondId) ?: return null
+        val plate = listOf(first, second).firstOrNull { sign ->
+            sign.category == SignCategory.Additional
+        } ?: return null
+        val main = listOf(first, second).firstOrNull { sign ->
+            sign.category != SignCategory.Additional
+        } ?: return null
+        if (plate.id !in main.relatedIds) {
+            return null
+        }
+        return main to plate
+    }
 
     fun signsIn(category: SignCategory): List<TrafficSign> =
         signs.filter { sign -> sign.category == category }

@@ -99,7 +99,8 @@ fun SignDetailScreen(
     signs: List<TrafficSign>,
     initialIndex: Int,
     onBack: () -> Unit,
-    onOpenSign: (TrafficSign) -> Unit
+    onOpenSign: (TrafficSign) -> Unit,
+    onOpenStack: (TrafficSign, TrafficSign) -> Unit
 ) {
     val context = LocalContext.current
     val inForceLabel = stringResource(R.string.kresz_in_force_from)
@@ -155,6 +156,7 @@ fun SignDetailScreen(
                     sign = signs[page],
                     inForceLabel = inForceLabel,
                     onOpenSign = onOpenSign,
+                    onOpenStack = onOpenStack,
                     modifier = Modifier.fillMaxSize()
                 )
             }
@@ -192,6 +194,7 @@ private fun SignPage(
     sign: TrafficSign,
     inForceLabel: String,
     onOpenSign: (TrafficSign) -> Unit,
+    onOpenStack: (TrafficSign, TrafficSign) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -257,7 +260,14 @@ private fun SignPage(
             RelatedBlock(
                 title = stringResource(R.string.related_signs),
                 ids = related,
-                onOpenSign = onOpenSign
+                onOpenSign = { other ->
+                    val stack = SignCatalog.stackOf(sign.id, other.id)
+                    if (stack == null) {
+                        onOpenSign(other)
+                    } else {
+                        onOpenStack(stack.first, stack.second)
+                    }
+                }
             )
             RelatedBlock(
                 title = stringResource(R.string.confused_signs),

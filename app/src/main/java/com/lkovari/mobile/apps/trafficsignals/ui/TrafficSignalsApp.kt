@@ -27,6 +27,7 @@ import com.lkovari.mobile.apps.trafficsignals.ui.screens.LicenseScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.MissingSignScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.SignDetailScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.screens.SignGridScreen
+import com.lkovari.mobile.apps.trafficsignals.ui.screens.SignStackScreen
 import com.lkovari.mobile.apps.trafficsignals.ui.theme.TrafficSignalsTheme
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -158,6 +159,38 @@ private fun TrafficSignalsNav(
                     onBack = { navController.popBackStack() },
                     onOpenSign = { sign ->
                         navController.navigate("sign/${sign.category.name}/${sign.id}")
+                    },
+                    onOpenStack = { main, plate ->
+                        navController.navigate("stack/${main.id}/${plate.id}")
+                    }
+                )
+            }
+        }
+        composable(
+            route = "stack/{mainId}/{plateId}",
+            arguments = listOf(
+                navArgument("mainId") { type = NavType.StringType },
+                navArgument("plateId") { type = NavType.StringType }
+            )
+        ) { entry ->
+            val mainId = entry.arguments?.getString("mainId").orEmpty()
+            val plateId = entry.arguments?.getString("plateId").orEmpty()
+            val stack = SignCatalog.stackOf(mainId, plateId)
+            if (stack == null) {
+                MissingSignScreen(onBack = { navController.popBackStack() })
+            } else {
+                val main = stack.first
+                SignStackScreen(
+                    main = main,
+                    plate = stack.second,
+                    onBack = {
+                        val mainRoute = "sign/${main.category.name}/${main.id}"
+                        val returned = navController.popBackStack(mainRoute, inclusive = false)
+                        if (!returned) {
+                            navController.navigate(mainRoute) {
+                                popUpTo(entry.id) { inclusive = true }
+                            }
+                        }
                     }
                 )
             }
